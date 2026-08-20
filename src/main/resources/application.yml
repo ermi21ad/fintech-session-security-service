@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: fintech-session-security-service
+  data:
+    redis:
+      host: 127.0.0.1
+      port: 6379
+      timeout: 3000ms
+      lettuce:
+        pool:
+          max-active: 8
+          max-idle: 8
+          min-idle: 2
+          max-wait: 1000ms
+
+server:
+  port: 8080
